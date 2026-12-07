@@ -33,7 +33,7 @@
   },
   "license": "MIT",
   "engines": {
-    "node": "26.14.0"
+    "node": "26.x"
   },
   "resolutions": {
     "eslint/minimatch": "11.0.8",
